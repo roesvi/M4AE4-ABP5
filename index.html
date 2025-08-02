@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actividades de Programación</title>
+    <link rel="stylesheet" href="./assets/css/styles.css">
+</head>
+<body>
+    <h1>Actividad M4AE4 - ABP5</h1>
+    
+    <div class="activity">
+        <h2>1. Sumatoria hasta n</h2>
+        <p>Construya una función que dado un número n entero y menor que 100 calcule la sumatoria de 1 hasta n.</p>
+        <div class="input-group">
+            <label for="num1">Ingrese un número (n < 100):</label>
+            <input type="number" id="num1" min="1" max="99">
+            <button onclick="calculateSum()">Calcular Sumatoria</button>
+        </div>
+        <div class="result" id="result1"></div>
+    </div>
+    
+    <div class="activity">
+        <h2>2. Número Primo</h2>
+        <p>Construya una función que imprima si un número es primo o no.</p>
+        <div class="input-group">
+            <label for="num2">Ingrese un número:</label>
+            <input type="number" id="num2" min="1">
+            <button onclick="checkPrime()">Verificar Primo</button>
+        </div>
+        <div class="result" id="result2"></div>
+    </div>
+    
+    <div class="activity">
+        <h2>3. Cuenta Regresiva</h2>
+        <p>Cree una función que dado un número n entero y menor que 100 imprima la cuenta regresiva.</p>
+        <div class="input-group">
+            <label for="num3">Ingrese un número (n < 100):</label>
+            <input type="number" id="num3" min="1" max="99">
+            <button onclick="countDown()">Mostrar Cuenta Regresiva</button>
+        </div>
+        <div class="result" id="result3"></div>
+    </div>
+    
+    <div class="activity">
+        <h2>4. Sumatoria de Números Pares</h2>
+        <p>Construya una función que dado un número n entero mayor que 10 y menor que 1000 calcule la sumatoria de todos los números pares contenidos en el rango.</p>
+        <div class="input-group">
+            <label for="num4">Ingrese un número (10 < n < 1000):</label>
+            <input type="number" id="num4" min="11" max="999">
+            <button onclick="sumEvenNumbers()">Calcular Sumatoria Pares</button>
+        </div>
+        <div class="result" id="result4"></div>
+    </div>
+    
+    <div class="activity">
+        <h2>5. Tabla de Multiplicar</h2>
+        <p>Cree una función que permite dado un número n imprima la tabla de multiplicar de dicho número hasta el 12.</p>
+        <div class="input-group">
+            <label for="num5">Ingrese un número:</label>
+            <input type="number" id="num5" min="1">
+            <button onclick="showMultiplicationTable()">Mostrar Tabla</button>
+        </div>
+        <div class="result" id="result5"></div>
+    </div>
+    
+    <div class="activity">
+        <h2>6. Ordenar Arreglo</h2>
+        <p>Cree un programa que dado un arreglo de números desordenados los ordene ascendentemente.</p>
+        <div class="input-group">
+            <label for="array6">Ingrese números separados por comas:</label>
+            <input type="text" id="array6" class="array-input" placeholder="Ejemplo: 5,3,8,1,2">
+            <button onclick="sortArray()">Ordenar Arreglo</button>
+        </div>
+        <div class="result" id="result6"></div>
+    </div>
+    <footer>
+        <p>Copyright - 2025 - Desarrollado por Roesvi</p>
+    </footer>
+    <script src="./assets/js/script.js"></script>
+</body>
+</html>
